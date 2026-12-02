@@ -29,7 +29,7 @@
     "sharp": "0.32.6"
   },
   "devDependencies": {
-    "@svgr/webpack": "6.2.1",
+    "@svgr/webpack": "6.5.1",
     "@types/luxon": "2.4.0",
     "@types/node": "17.0.45",
     "@types/react": "17.0.43",
